@@ -43,6 +43,7 @@ const baseDestinations = [
   {"slug": "recife", "name": "Recife", "state": "Pernambuco", "region": "Nordeste", "description": "Descubra a cidade e escreva novas histórias.", "image": "/images/recife.jpg", "imageAlt": "Paisagem de Recife", "pdfUrl": ""},
   {"slug": "porto-seguro", "name": "Porto Seguro", "state": "Bahia", "region": "Nordeste", "description": "Uma viagem para colecionar dias de sol e boas lembranças.", "image": "/images/porto-seguro.jpg", "imageAlt": "Paisagem de Porto Seguro", "pdfUrl": ""},
   {"slug": "salvador", "name": "Salvador", "state": "Bahia", "region": "Nordeste", "description": "Uma cidade de encontros para sentir e descobrir.", "image": "/images/salvador.jpg", "imageAlt": "Paisagem de Salvador", "pdfUrl": ""},
+  {"slug": "ilheus", "name": "Ilhéus", "state": "Bahia", "region": "Nordeste", "description": "Praias, cacau e histórias para viver na Costa do Cacau.", "image": "/images/ilheus.jpg", "imageAlt": "Vista aérea da praia e do litoral de Ilhéus", "pdfUrl": ""},
   {"slug": "penha-beto-carrero", "name": "Penha (Beto Carrero)", "state": "Santa Catarina", "region": "Sul", "description": "Uma aventura para compartilhar e lembrar por muito tempo.", "image": "/images/penha-beto-carrero.jpg", "imageAlt": "Paisagem de Penha (Beto Carrero)", "pdfUrl": ""},
 ];
 // pdfUrl vem do manifesto gerado automaticamente (scripts/generate-pdf-manifest.mjs) a partir de public/roteiros/*.pdf.
